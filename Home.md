@@ -55,8 +55,8 @@
 4. Preview the website locally.
    Create a new terminal window.
 
-        cd ~/nfarring.github.com
-        ../venv/bin/python -m pelican.server
+        cd ~/workspace/nfarring.github.com
+        ../nathanfarrington.com/venv/bin/python -m pelican.server
 
 5. Create a new terminal window.
    Launch a web browser.
